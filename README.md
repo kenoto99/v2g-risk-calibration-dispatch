@@ -24,6 +24,7 @@ Everything here is simulation. No field measurements are included.
 | `v555/fear_*_480_20_*`, `v555/fear_*_500_100_*` | Pilot and final held-out outputs |
 | `v555/protocol.txt`, `v555/NOTES_v554_v555.md` | Frozen protocol and the authors' run notes |
 | `extended_days600-999/` | Post hoc run on days 600 to 999: protocol, run script and outputs |
+| `opendss_check/` | Cross-check of the power-flow solver against OpenDSS on 216 hourly operating points |
 | `analysis/stats.py` | Pre-specified statistics for either held-out set |
 | `analysis/make_figures.py` | Result figures of the manuscript |
 
