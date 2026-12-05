@@ -1,0 +1,6 @@
+Extended evaluation, written before the run (2026-12-05). Frozen V554/V555 controller and code, unchanged.
+Days 600:1000 (N=400), same three conditions (ac_engine 0.3, ac69 0.2, ac69 0.3), same margins m90 from days 210:220.
+Analysis fixed in advance, identical to protocol.txt: exact two-sided conditional McNemar C1 vs C4 on daily exceedance
+(realized ledger > 0.001+1e-10), Bonferroni x3; paired percentile bootstrap of mean gap E_C4 - 0.25 E_C1, 20000 resamples, seed 555.
+Descriptive: per-controller exceedance, export, accepted blocks, severity mean/CVaR90/CVaR95/max, compliance, loss, ledgers.
+Status: post hoc addition decided after the 100-day result was known; reported as such. No retuning. One run only.

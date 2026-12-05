@@ -1,0 +1,1 @@
+Frozen V554 controller, days 500:600, three conditions, paired exact McNemar Bonferroni 3, bootstrap 20000 seed555, no retuning.

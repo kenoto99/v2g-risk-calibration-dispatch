@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "State-dependent risk calibration and variable V2G dispatch for coordinated EV-PV-BESS operation in active distribution networks: code and data"
+message: "If you use this software or data, please cite it as below."
+type: software
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: https://github.com/kenoto99/v2g-risk-calibration-dispatch
+authors:
+  - family-names: Yenchamchalit
+    given-names: Kulsomsup
+    affiliation: Thepsatri Rajabhat University
+    orcid: https://orcid.org/0009-0008-2029-3206
+  - family-names: Phanrattanachai
+    given-names: Kritphon
+    affiliation: Phetchabun Rajabhat University
+    orcid: https://orcid.org/0000-0002-7882-8006
+  - family-names: Sonasang
+    given-names: Somchat
+    affiliation: Nakhon Phanom University
+    orcid: https://orcid.org/0000-0002-3261-4547
+  - family-names: Angkawisittpan
+    given-names: Niwat
+    affiliation: Mahasarakham University
+    orcid: https://orcid.org/0000-0001-5413-8417
+  - family-names: Prabpal
+    given-names: Prakasit
+    affiliation: Udon Thani Technical College
+    orcid: https://orcid.org/0000-0002-2252-744X
+  - family-names: Boonraksa
+    given-names: Promphak
+    affiliation: Rajamangala University of Technology Suvarnabhumi
+    orcid: https://orcid.org/0000-0002-6255-0521
+keywords:
+  - vehicle-to-grid
+  - active distribution network
+  - risk calibration
+  - AC power flow
+  - battery energy storage
+  - IEEE 33-bus
+  - 69-bus feeder
