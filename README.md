@@ -73,5 +73,5 @@ joint gain in risk and flexibility. See the manuscript for the full discussion a
 
 ## Citation and license
 
-Please cite the archive using `CITATION.cff`. The code and data are released under the MIT
+Please cite the archive using `CITATION.cff` (release v1.0.0: https://doi.org/10.5281/zenodo.24866226). The code and data are released under the MIT
 License (see `LICENSE`).
